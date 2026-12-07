@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的自我介紹</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Microsoft JhengHei", sans-serif;
+      background-color: #f6f1eb;
+      color: #444;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 500px;
+      margin: auto;
+      padding: 25px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      margin-top: 25px;
+      border-radius: 18px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    }
+
+    h1 {
+      color: #705c4c;
+    }
+
+    img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin: 15px;
+    }
+
+    p {
+      line-height: 1.8;
+    }
+
+    a {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 22px;
+      background: #705c4c;
+      color: white;
+      text-decoration: none;
+      border-radius: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+  <div class="card">
+
+    <h1>我的自我介紹</h1>
+
+    <img src="photo.jpg" alt="我的圖片">
+
+    <h2>基本資料</h2>
+
+    <p>
+      姓名：戴婉蕙<br>
+      學號：115123127
+    </p>
+
+    <h2>關於我</h2>
+
+    <p>
+      大家好，我目前就讀國立空中大學。
+      平常喜歡學習新的事物，也對電腦、
+      網路及數位應用很有興趣。
+      希望透過這門課學會基本的網頁製作。
+    </p>
+
+    <h2>我的學習目標</h2>
+
+    <p>
+      希望能學會HTML網頁製作，
+      並把所學運用在生活與工作上。
+    </p>
+
+    <a href="https://www.nou.edu.tw/" target="_blank">
+      國立空中大學網站
+    </a>
+
+  </div>
+</div>
+
+</body>
+</html>
